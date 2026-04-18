@@ -46,6 +46,8 @@ const characters: Character[] = [
   { name: 'Crispin' },
   { name: 'Mafer' },
   { name: 'Ale' },
+  { name: 'Lelis' },
+  
 ];
 
 const futbolCharacters: Character[] = [
